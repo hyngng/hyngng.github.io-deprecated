@@ -9,7 +9,7 @@ start_with_ads: false
 toc: true
 
 date: 2026-05-16 17:25:00 +0900
-last_modified_at: 2026-07-01 20:31:00 +0900
+last_modified_at: 2026-11-25 22:10:00 +0900
 
 lang: en-US
 ---
@@ -64,7 +64,7 @@ However, although I understand the content, I also wonder whether this approach 
 
 I found this passage remarkably well-stated. For a long time, Confucianism has been the foundation of East Asian order. Looking particularly at East Asian history, Confucian thought continues to function as an implicit premise of social order even through the period of enlightenment and into modern society. My parents and grandparents, even if they do not strictly enforce hierarchies between men and women or between parents and children, would often subtly mention them, and many people—including myself—still pour alcohol and hold memorial services at ancestral graves during Seollal and Chuseok. Confucianism is so familiar to us that simply not following this cultural pipeline feels uneducated, improper, or at least awkward.
 
-But personally, I have long felt a lingering aftertaste from that Confucian culture. My parents would urge me to join the ancestral rites but avoided explaining why we must perform them. I had questions—why does honoring ancestors have to be limited to pouring alcohol and bowing at the gravesite, whether these people practiced Confucian teachings in their daily lives, and whether they had clear sources like the "Sarye Pyeollam (四禮便覽)" or the "Book of Rites (禮記)"—but I could not easily ask. Watching several adults in black socks and white shirts bowing before a folding screen in an oppressive atmosphere, and later having to follow suit, was something I simply could not understand. I knew that ancestral rites are a tradition to be accepted, but tradition often amounts to nothing more than a faded meaning with only the form remaining.
+But I have long felt a lingering aftertaste from that Confucian culture. My parents would urge me to join the ancestral rites but seemed to avoid explaining why we must perform them. I had questions—why does honoring ancestors have to be limited to pouring alcohol and bowing at the gravesite, whether these people practiced Confucian teachings in their daily lives, and whether they had clear sources like the "Sarye Pyeollam (四禮便覽)" or the "Book of Rites (禮記)"—but it was hard to ask them directly. Watching several adults in black socks and white shirts bow before a folding screen in an oppressive atmosphere, and later having to follow suit, was hard to understand, and I still feel the same way. I knew that ancestral rites are a tradition to be accepted, but tradition often amounts to nothing more than a faded meaning with only the form remaining.
 
 And Lao Tzu precisely criticizes this point. The rejection of artificiality (人爲), the direct competition with the Confucian school. At first I thought it was merely audacious, but I was struck when I read the part pointing out the peculiarity of form overwhelming substance. Its gist well explained the discomfort I had felt. If filial piety and ancestral rites were spontaneous, unbound by fixed times and rules—if their message were rooted in human nature, such as "They lived through truly difficult times" or "I miss the sight of them laughing and giving me rice cake when I was young"—then that sentiment would exist in me as well, and there would be no questions or discomfort.
 

@@ -9,7 +9,7 @@ start_with_ads: false
 toc: true
 
 date: 2026-05-16 17:25:00 +0900
-last_modified_at: 2026-07-01 20:31:00 +0900
+last_modified_at: 2026-11-25 22:10:00 +0900
 
 lang: fr-FR
 ---
@@ -66,7 +66,7 @@ Cependant, tout en comprenant le propos, je me dis que c'est une approche trop i
 
 Des phrases que j'ai trouvées magnifiques. Pendant longtemps, le confucianisme a constitué le fondement de l'ordre en Asie de l'Est. Même après l'ouverture et jusqu'à la société moderne, la pensée confucéenne fonctionne comme un postulat tacite de l'ordre social. Mes parents et grands-parents, sans strictement suivre la hiérarchie entre hommes et femmes ou entre parents et enfants, y faisaient subtilement référence. Encore aujourd'hui, beaucoup de gens, moi y compris, versent de l'alcool devant les tombes ancestrales et accomplissent les rites ancestraux lors du Nouvel An lunaire ou de Chuseok. Le confucianisme nous est si familier que le simple fait de ne pas suivre ce pipeline culturel semble inculturel, impie, ou du moins étrange.
 
-Mais personnellement, j'ai longtemps ressenti un arrière-goût amer dans cette culture confucéenne. Mes parents m'invitaient à participer aux rites ancestraux, mais évitaient d'expliquer pourquoi il fallait les accomplir. Pourquoi honorer les ancêtres devait-il se résumer à verser de l'alcool et à s'incliner devant la tombe ? Ces personnes pratiquaient-elles réellement les enseignements confucéens au quotidien ? Avaient-ils des sources claires comme le Saryepyeonram ou le Liji ? Je me posais ces questions, mais je n'osais pas les poser. Dans une atmosphère coercitive, voir plusieurs adultes en chaussettes noires et chemises blanches s'incliner devant un paravent, puis devoir les imiter plus tard — je ne comprenais absolument pas. Je savais que les rites ancestraux étaient une tradition à accepter, mais cette tradition n'était bien souvent que forme vidée de sens.
+Mais j'ai longtemps ressenti un arrière-goût amer de cette culture confucéenne. Mes parents m'invitaient à participer aux rites ancestraux, mais semblaient éviter d'expliquer pourquoi il fallait les accomplir. Pourquoi honorer les ancêtres devait-il se résumer à verser de l'alcool et à s'incliner devant la tombe ? Ces personnes pratiquaient-elles réellement les enseignements confucéens au quotidien ? Avaient-ils des sources claires comme le Saryepyeonram ou le Liji ? Ces questions me venaient, mais il m'était difficile de les poser directement. Dans une atmosphère coercitive, voir plusieurs adultes en chaussettes noires et chemises blanches s'incliner devant un paravent, puis devoir les imiter plus tard — c'était difficile à comprendre, et je pense encore la même chose. Je savais que les rites ancestraux étaient une tradition à accepter, mais cette tradition n'était bien souvent que forme vidée de sens.
 
 Et Lao Tseu critique exactement ce point. Le rejet de l'artifice, la confrontation directe avec l'école confucéenne. Au début, j'ai trouvé cela audacieux, mais j'ai été stupéfait en lisant la partie où il souligne l'étrangeté qui apparaît quand la forme écrase le fond. Son propos explique bien le malaise que je ressentais. Si la piété filiale et les rites ancestraux étaient spontanés, sans heure ni règle fixes, et que leur message était lié à la nature humaine — « C'était une personne qui a vécu une époque vraiment difficile », « Son souvenir me manque, quand il me donnait un morceau de gâteau en souriant quand j'étais petit, j'aimerais le revoir » — alors ce sentiment, qui est aussi le mien, n'aurait soulevé aucune question ni malaise.
 
